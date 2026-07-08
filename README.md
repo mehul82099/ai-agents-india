@@ -163,3 +163,5 @@ MIT — free to use, build, and sell with.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:412991&height=120&section=footer" width="100%"/>
 
 </div>
+
+<!-- Updated: July 2026 -->
